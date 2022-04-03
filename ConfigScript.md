@@ -3,7 +3,7 @@
 The configuration (config) file is just a list of the app(s) you want to keep from running on boot.<br>
 This list will be imported when the module is installed.<br>
 
-##### File location and name.
+#### File location and name.
 
 Your configuration file needs to be in located in the `Download` directory on the device.<br>
 _Normally `/sdcard/Download/`_
@@ -21,7 +21,7 @@ _`sDebloat_config` will take precedence if multiple config files are found._
 ---
 
 <!--- [ Set by defualt so it does not need to be included in the config script. ]
-##### Troubleshooting.
+#### Troubleshooting.
 
 There are two options that can be added to the config file for extra troubleshooting.
 These will increase the log file by adding 
@@ -31,7 +31,7 @@ VerboseLog			# More aggressive logging.
 -->
 
 
-##### Define a list of stock apps for debloating:
+#### Define a list of stock apps for debloating:
 Include the name of the app(s) you want to hide on boot.<br>
 This needs to be the actual file name of the system app.<br>
 The names are style and case-sensitive.<br>
@@ -52,7 +52,7 @@ _A stub file is a placeholder app.<br>
 A reduced version of the app so the full version can be downloaded.<br>
 When a stub app is installed as system app, the full version will be treated as a system app._
 
-##### File format:
+#### File format:
 - The file name of the app.
 - One name per line.
 
@@ -119,11 +119,11 @@ _Google QuickSearch (Velvet) will not be imported since it is marked as a commen
 
 Calculator
 CalculatorGooglePrebuilt	# Google Calculator
-Chrome						# Chrome Browser
-Chrome-Stub					# Chrome Browser
-ExactCalculator				# LineageOS Calculator
-# Velvet						# Google Quick Search
-YouTube						# Google YouTube
+Chrome				# Chrome Browser
+Chrome-Stub			# Chrome Browser
+ExactCalculator			# LineageOS Calculator
+# Velvet			# Google Quick Search
+YouTube				# Google YouTube
 YouTubeMusicPrebuilt		# Google YouTube Music
 ```
 
