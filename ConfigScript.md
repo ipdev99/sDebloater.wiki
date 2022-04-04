@@ -49,7 +49,7 @@ Incorrect : `YOUTUBE`<br>
 Incorrect : `youtube`<br>
 
 _A stub file is a placeholder app.<br>
-A reduced version of the app so the full version can be downloaded.<br>
+It is a reduced version of the app so the full version can be downloaded.<br>
 When a stub app is installed as system app, the full version will be treated as a system app._
 
 #### File format:
@@ -75,7 +75,7 @@ The imported list would be identical to this config file.
 ---
 
 You can add notes and comments to the config file.<br>
-Comments are marked by the `#` symble.<br>
+Comments are marked by the `#` symbol.<br>
 _Comments will not be imported._<br>
 
 Example:<br>
