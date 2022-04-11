@@ -21,7 +21,7 @@ _`sDebloater_config` will take precedence if multiple config files are found._
 ##### Note:
 The original configuration file format has been depreciated.<br>
 If you are still using the original configuration file.<br>
-See [[SystemlessDebloatererList|SystemlessDebloatererList]] for more information.
+See [[SystemlessDebloaterList|SystemlessDebloaterList]] for more information.
 
 ---
 
