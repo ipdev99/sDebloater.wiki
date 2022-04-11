@@ -3,36 +3,29 @@
 The configuration (config) file is just a list of the app(s) you want to keep from running on boot.<br>
 This list will be imported when the module is installed.<br>
 
-#### File location and name.
+##### File location and name.
 
 Your configuration file needs to be in located in the `Download` directory on the device.<br>
 _Normally `/sdcard/Download/`_
 
 Your configuration file needs to be named one of the following.
-- `sDebloat_config`
-- `sDebloat-config.txt`
+- `sDebloater_config`
+- `sDebloater-config.txt`
 
 <!---
 - `SystemlessDebloaterList.sh`
 -->
 
-_`sDebloat_config` will take precedence if multiple config files are found._
+_`sDebloater_config` will take precedence if multiple config files are found._
+
+##### Note:
+The original configuration file format has been depreciated.<br>
+If you are still using the original configuration file.<br>
+See [[SystemlessDebloatererList|SystemlessDebloatererList]] for more information.
 
 ---
 
-<!--- [ Set by defualt so it does not need to be included in the config script. ]
-#### Troubleshooting.
-
-There are two options that can be added to the config file for extra troubleshooting.
-These will increase the log file by adding 
-
-VerboseLog			# More aggressive logging.
-# MultiDebloat		# Search for all instances of system apps for debloating.
--->
-
-
-#### Define a list of stock apps for debloating:
-Include the name of the app(s) you want to hide on boot.<br>
+##### Define a list of stock apps for debloating:
 This needs to be the actual file name of the system app.<br>
 The names are style and case-sensitive.<br>
 _It must match the actual file name._
@@ -49,10 +42,10 @@ Incorrect : `YOUTUBE`<br>
 Incorrect : `youtube`<br>
 
 _A stub file is a placeholder app.<br>
-It is a reduced version of the app so the full version can be downloaded.<br>
+A reduced version of the app so the full version can be downloaded.<br>
 When a stub app is installed as system app, the full version will be treated as a system app._
 
-#### File format:
+##### File format:
 - The file name of the app.
 - One name per line.
 
@@ -74,8 +67,8 @@ The imported list would be identical to this config file.
 
 ---
 
-You can add notes and comments to the config file.<br>
-Comments are marked by the `#` symbol.<br>
+You can add comments (notes) to the config file.<br>
+Comments are marked by the `#` symble.<br>
 _Comments will not be imported._<br>
 
 Example:<br>
@@ -119,11 +112,11 @@ _Google QuickSearch (Velvet) will not be imported since it is marked as a commen
 
 Calculator
 CalculatorGooglePrebuilt	# Google Calculator
-Chrome				# Chrome Browser
-Chrome-Stub			# Chrome Browser
-ExactCalculator			# LineageOS Calculator
-# Velvet			# Google Quick Search
-YouTube				# Google YouTube
+Chrome						# Chrome Browser
+Chrome-Stub					# Chrome Browser
+ExactCalculator				# LineageOS Calculator
+# Velvet						# Google Quick Search
+YouTube						# Google YouTube
 YouTubeMusicPrebuilt		# Google YouTube Music
 ```
 
@@ -140,4 +133,4 @@ YouTubeMusicPrebuilt
 ---
 
 ---
-#### Copyright (c) zgfg @ xda-developers, 2020-2022
+#### Systemless Debloater (REPLACE) Magisk Module. Copyright (c) zgfg @ xda-developers, 2020-2022
